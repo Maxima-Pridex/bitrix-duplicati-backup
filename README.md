@@ -52,7 +52,7 @@
 mkdir -p /opt/bitrix_mysql_backup
 cd /opt/bitrix_mysql_backup
 curl -fL --output install.sh \
-  https://raw.githubusercontent.com/avmaksimov/bitrix-duplicati-backup/main/install.sh
+  https://raw.githubusercontent.com/Maxima-Pridex/bitrix-duplicati-backup/main/install.sh
 bash install.sh
 ```
 
@@ -145,3 +145,5 @@ SQL-файлы предназначены для импорта в выбран�
 ## Лицензия
 
 Проект распространяется на условиях [лицензии MIT](LICENSE).
+
+«Максима Прайдекс» - бренд ООО «МТГ. Бизнес-решения».

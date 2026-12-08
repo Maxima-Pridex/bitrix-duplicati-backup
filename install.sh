@@ -7,7 +7,7 @@ umask 077
 # Install beside this script unless an explicit destination was supplied.
 ScriptDir=$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)
 InstallDir="${BITRIX_BACKUP_INSTALL_DIR:-$ScriptDir}"
-GitHubRepo="${BITRIX_BACKUP_GITHUB_REPO:-avmaksimov/bitrix-duplicati-backup}"
+GitHubRepo="${BITRIX_BACKUP_GITHUB_REPO:-Maxima-Pridex/bitrix-duplicati-backup}"
 GitHubBranch="${BITRIX_BACKUP_BRANCH:-main}"
 LocalSource="${BITRIX_BACKUP_SOURCE_DIR:-}"
 # Explicit allowlist of program files; dot-prefixed files are excluded from extraction.

@@ -52,7 +52,7 @@ For example, create a directory and download the installer into it:
 mkdir -p /opt/bitrix_mysql_backup
 cd /opt/bitrix_mysql_backup
 curl -fL --output install.sh \
-  https://raw.githubusercontent.com/avmaksimov/bitrix-duplicati-backup/main/install.sh
+  https://raw.githubusercontent.com/Maxima-Pridex/bitrix-duplicati-backup/main/install.sh
 bash install.sh
 ```
 
@@ -145,3 +145,5 @@ Individual `.sql` files are intended for import into a chosen MySQL database. Fu
 ## License
 
 This project is distributed under the [MIT License](LICENSE).
+
+Maxima Pridex is a brand of MTG. Business Solutions.
